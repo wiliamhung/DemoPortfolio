@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <!-- Cấu trúc BEM - Block - Element - Modifier
+     Khối chính - Thành phần con - Biến thể -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="responsive.css">
+     <link
+      rel="icon"
+      href="./assets/rocket-icon.ico"
+    />
+
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Hung's Portfolio</title>
+</head>
+<body>
+    <!-- 
+        Header
+    -->
+    <header>
+    <div class="container header__container">
+    <!-- Dòng bên trái -->
+     <div class="header__column--left">
+        <!-- Avatar -->
+         <div class="header__img"></div>
+
+         <div class="header__content--left">
+            <h2 class="header__title">Nguyễn Vũ Tuấn Hùng</h2>
+            <div class="header__badge--container">
+                <div class="badge">Lập trình wed.</div>
+                <div class="badge">Fullstack developer</div>
+            </div>
+                <div>
+                    <p>Mong muốn được ứng tuyển vào vị trí <span>Intern Developer</span> trong lĩnh vực lập trình wed</p>
+                </div>
+            </div>
+     </div>
+
+     <!-- Dòng bên phải -->
+      <div class="header__column--right">
+        <h2 class="header__title">Thông Tin Liên Hệ</h2>
+        <p>
+            Gửi email cho tôi tại:
+            <span>tramnguyen2k100@gmail.com</span>
+        </p>
+        <p>
+            Liên lạc di động với tôi tại:
+            <span>0396141883</span>
+        </p>
+      </div>
+         </div>
+    </header>
+
+    <!-- 
+        About Me - Phần giới thiệu bản thân  
+    -->
+    <section class="aboutMe__section">
+
+      <!--  Nội dung chính -->
+        <div class="aboutMe__container">
+          <div class="aboutMe__content_container">
+            <h1 class="section__title">Giới thiệu bản thân</h1>
+
+            <p class="section__description">
+                Xin chào! Mình là sinh viên năm cuối trường đại học CNTT. Mình có niềm
+            đam mê với công việc lập trình và vô cùng yêu thích việc tạo ra các trang
+            web và mobile app hiện đại và có tính ứng dụng cao.
+            </p>
+              <div class="CTA">
+                <a 
+                href="./assets/CV_Resume.pdf" 
+                targer="_blank"
+                rel="noopener noreferrer" 
+                class="primaryButton" 
+                download>Tải CV</a>
+
+                <a 
+                href="#ProjectContainer"
+                class="outlineButton"
+                >Xem dự án</a>
+              </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- 
+      Skills-Kỹ năng
+    -->
+      <section class="skills__section">
+      <div class="container skills__container">
+        <!-- header -->
+        <div class="section__header">
+          <h1 class="section__title">Kỹ năng & Chuyên môn</h1>
+
+          <p class="section__description">
+            Là một nhà phát triển web mới vào nghề, mình có nền tảng vững chắc về các
+            framework front-end và backend.
+          </p>
+        </div>
+
+        <!-- grid -->
+        <div class="skills__grid_container">
+          <!-- grid item 1 -->
+          <div class="skills__grid_item"></div>
+
+          <!-- grid item 2 -->
+          <div class="skills__grid_item">
+            <div class="skills__grid_item_header">
+              <div>
+                <img
+                  src="https://png.pngtree.com/element_our/png_detail/20181213/blue-round-button-for-capabilityheadhumanknowledgeskill-png_268412.jpg"
+                  alt="check-icon"
+                  class="image"
+                />
+                <h2>Công cụ & Công nghệ</h2>
+              </div>
+              <p>
+                Thành thạo nhiều công cụ lập trình web hiện đại, có kinh nghiệm xây
+                dựng các ứng dụng web tương tác, thân thiện với người dùng và đam mê
+                viết mã sạch, dễ bảo trì.
+              </p>
+              </div>
+              <!-- skill logos -->
+              <!-- list -->
+               <div class="icon-list">
+               <div class="Cicon">
+               </div>
+               <span>Languge C</span>
+               <div class="Ccong">
+               </div>
+                <span>Language C++</span>
+               <div class="Html">
+               </div>
+               <span>Language Html</span>
+               <div class="Css">
+               </div>
+               <span>Language Css</span>
+               <div class="jvsc">
+               </div>
+               <span>Javascript</span>
+          </div>
+        </div>
+      </section>
+</body>
+</html>
